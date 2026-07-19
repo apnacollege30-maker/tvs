@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "Candidate": {
+      "title": "Candidate",
+      "description": "Information about a job candidate's application",
+      "type": "object",
+      "properties": {
+        "fullName": { "type": "string", "description": "Candidate's full name" },
+        "fatherName": { "type": "string", "description": "Father's name" },
+        "dob": { "type": "string", "format": "date", "description": "Date of Birth" },
+        "age": { "type": "integer", "description": "Age" },
+        "gender": { "type": "string", "enum": ["Male", "Female", "Other", ""], "description": "Gender" },
+        "mobileNumber": { "type": "string", "description": "Contact number" },
+        "email": { "type": "string", "format": "email", "description": "Email address" },
+        "state": { "type": "string", "description": "Residential state" },
+        "district": { "type": "string", "description": "Residential district" },
+        "mandal": { "type": "string", "description": "Mandal or Block" },
+        "landmark": { "type": "string", "description": "Address landmark" },
+        "highestQualification": { "type": "string", "description": "Highest level of academic qualification" },
+        "branch": { "type": "string", "description": "Specialization branch or major" },
+        "collegeName": { "type": "string", "description": "Name of college attended" },
+        "university": { "type": "string", "description": "Affiliated university" },
+        "yearOfPassing": { "type": "string", "description": "Graduation year" },
+        "percentageCgpa": { "type": "string", "description": "Academic scores" },
+        "isFresher": { "type": "string", "enum": ["Yes", "No", ""], "description": "Fresh graduate status" },
+        "previousCompany": { "type": "string", "description": "Previous company name if experienced" },
+        "experienceYears": { "type": "string", "description": "Years of experience" },
+        "currentSalary": { "type": "string", "description": "Current salary details" },
+        "expectedSalary": { "type": "string", "description": "Expected salary details" },
+        "preferredLocation": { "type": "string", "enum": ["Chennai", "Any Location", ""], "description": "Job preference location" },
+        "canJoinImmediately": { "type": "string", "enum": ["Yes", "Within 15 Days", "Within 30 Days", ""], "description": "Immediate availability status" },
+        "resumeName": { "type": "string", "description": "Resume file name" },
+        "timestamp": { "type": "string", "description": "Date and time of submission" },
+        "status": { "type": "string", "enum": ["Received", "Screened", "Interview Scheduled", "Selected", "Rejected"], "description": "Current status of applicant" }
+      },
+      "required": ["fullName", "email", "mobileNumber", "highestQualification", "collegeName", "yearOfPassing", "percentageCgpa", "preferredLocation", "canJoinImmediately"]
+    }
+  },
+  "firestore": {
+    "/candidates/{candidateId}": {
+      "schema": "#/entities/Candidate",
+      "description": "Candidate applications collection"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TVS Freshers Recruitment System",
+  "description": "A comprehensive recruitment system for Brakes India Pvt Ltd (TVS Brake Manufacturing) with Google Sheets database connection, automatic Google Docs onboarding manual generator, candidate screening, and workflow automation guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
